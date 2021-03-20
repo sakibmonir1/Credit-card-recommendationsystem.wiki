@@ -16,12 +16,12 @@ Start Time: 7.30 pm End Time: 8.15 pm
 * Finish working on use case details.
 * Design UI draft for each feature.
 
-|           #   Action                                       |   # Assigned Team Member(s)  | # Deadline   |
+|              Action                                        |    Assigned Team Member(s)   |  Deadline    |
 |------------------------------------------------------------|------------------------------|--------------|
 |       Use Case Diagram                                     |       SM, SK                 |  25/03/21    |
 |       Use Case Details                                     |       SS, AR                 |  25/03/21    |              
 | Design a draft UI for "login" use case                     |         SS                   |  25/03/21    |
-|Design a draft UI for "Sign Up"use case                     |         SS                   |  25/03/21    |
+|Design a draft UI for "Sign Up" use case                    |         SS                   |  25/03/21    |
 |Design a draft UI for "Creating Profile" use case           |         SK                   |  25/03/21    |
 |Design a draft UI for "Get Recommendation" use case         |       SM, AR                 |   25/03/21   |
 |Design a draft UI for "Search" use case                     |         SK                   |   25/03/21   |
