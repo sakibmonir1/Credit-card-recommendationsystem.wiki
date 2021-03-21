@@ -26,7 +26,7 @@ Start Time: 7.30 pm End Time: 8.15 pm
 |Design a draft UI for "Get Recommendation" use case         |       SM, AR                 |   25/03/21   |
 |Design a draft UI for "Search" use case                     |         SK                   |   25/03/21   |
 |Design a draft UI for "Sign Out" use case                   |         SS                   |   25/03/21   |
-|Design a draft UI for "Administrator Usage Action" use case |       SK,SM                 |   25/03/21   |
+|Design a draft UI for "Administrator Usage Action" use case |       SM, AR                 |   25/03/21   |
 
 
 
