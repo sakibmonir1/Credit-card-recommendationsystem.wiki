@@ -1,7 +1,8 @@
 Date: March 18, 2021  
 Location: Facebook Messenger  
 Attendees: Sakib Monir (SM), Shams Saniat (SS), Sumiaya Khan (SK), Abdullah Riyadh (AR)  
-Start Time: 7.30 pm End Time: 8.15 pm  
+Start Time: 7.30 pm  
+End Time: 8.15 pm  
 
 # Decisions 
 
