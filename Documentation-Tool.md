@@ -4,11 +4,13 @@
 For this project in documentation tool Sphinx will be used. Sphinx is a software that makes it simple to generate intelligent documentation. It is developed by Georg Brandl and licensed under the BSD license. It is used by Python Community.  
 
 # Sphinx Installation : 
-Follow the instruction of the link given bellow.
+Follow the instruction of the link given below.
+
 Link : [Sphinx Installation](https://www.sphinx-doc.org/en/master/usage/installation.htm)
 
 
 Or, follow a youtube video tutorial for installing. Link is given below.
+
 Link : [Installation](https://youtu.be/klNmZOOpSos)
 
 # Using Sphinx :
