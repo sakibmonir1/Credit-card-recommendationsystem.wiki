@@ -1,1 +1,1 @@
-![](diagrams/IMG_20210328_111238.jpg)
+![](https://github.com/sakibmonir1/Credit-card-recommendationsystem/blob/5a5b79687c887435dda0e64dab17b7c6b9a0fa03/diagrams/IMG_20210328_111238.jpg)
