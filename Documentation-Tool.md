@@ -6,7 +6,7 @@ For this project in documentation tool Sphinx will be used. Sphinx is a software
 # Sphinx Installation : 
 Follow the instruction of the link given below.
 
-Link : [Sphinx Installation](https://www.sphinx-doc.org/en/master/usage/installation.htm)
+Link : [Sphinx Installation](https://www.sphinx-doc.org/en/master/usage/installation.html)
 
 
 Or, follow a youtube video tutorial for installing. Link is given below.
