@@ -1,1 +1,1 @@
-Database Schema
+![](https://github.com/sakibmonir1/Credit-card-recommendationsystem/blob/1561ecf9b1e6c5cfa002fc43c482b6ff64833838/diagrams/Schema%20Diagram.png)Database Schema
