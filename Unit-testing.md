@@ -49,8 +49,6 @@ assert 4==4 is a successful assertion
 assert True is a successful assertion
 assert False is an assertion failure.
 
-if __name__ == '__main__':
-    unittest.main()
 
 ### **Usage**
 
