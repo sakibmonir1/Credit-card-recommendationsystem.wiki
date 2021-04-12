@@ -60,42 +60,42 @@ if __name__ == '__main__':
 
 ## **Testing these methods:**
 
-def add(x, y):
-    return x + y
+    def add(x, y):
+       return x + y
 
 
-def subtract(x, y):
-    return x - y
+    def subtract(x, y):
+       return x - y
 
 
-def multiply(x, y):
-    return x * y
+    def multiply(x, y):
+       return x * y
 
 
-def divide(x, y):
-    if y == 0:
-        raise ValueError('Can not divide by zero!')
-    return x / y
+    def divide(x, y):
+       if y == 0:
+          raise ValueError('Can not divide by zero!')
+       return x / y
 
 ### **Test Class**
 
 import pytest
 
-def test_file1_method1():
-	x=9
-	y=3
-	assert x+y == 12,"test passes"
-	assert x == y,"test failed"
-def test_file1_method2():
-	x=9
-	y=3
-	assert x*y == 27, "test passed" 
-def test_file1_method3():
-	x=9
-	y=3
-	assert x-y == 6, "test passed"
-def test_file1_method2():
-	x=9
-	y=3
-	assert x/y == 3, "test passed"
+    def test_file1_method1():
+	    x=9
+	    y=3
+	    assert x+y == 12,"test passes"
+	    assert x == y,"test failed"
+    def test_file1_method2():
+	    x=9
+	    y=3
+	    assert x*y == 27, "test passed" 
+    def test_file1_method3():
+	    x=9
+	    y=3
+	    assert x-y == 6, "test passed"
+    def test_file1_method2():
+	    x=9
+	    y=3
+	    assert x/y == 3, "test passed"
 
