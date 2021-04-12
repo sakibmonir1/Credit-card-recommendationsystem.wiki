@@ -99,7 +99,8 @@ Here we will apply different marker names to test methods and run specific tests
 
 ### **Test Class**
 
-import pytest
+
+    import pytest
 
     def test_file1_method1():
 	    x=9
